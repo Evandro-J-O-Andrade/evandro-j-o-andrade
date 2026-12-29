@@ -1,35 +1,66 @@
 ![Evandro Andrade • Desenvolvimento full stack, infraestrutura e jogos](evandro-andrade.svg)
 
-[LinkedIn](https://www.linkedin.com/in/evandrojoandrade/) · [YouTube](https://www.youtube.com/@Yasnanakase) · [Instagram](https://instagram.com/evandrojoandrade/)
+**[Portfólio](https://evandroandrade.pages.dev/)**　·　[LinkedIn](https://www.linkedin.com/in/evandrojoandrade/)　·　[YouTube](https://www.youtube.com/@Yasnanakase)　·　[Instagram](https://instagram.com/evandrojoandrade/)
 
-Trabalho com desenvolvimento de software e infraestrutura de TI em ambientes de saúde. Essa experiência orienta as perguntas que faço ao projetar um sistema. Quem pode acessar um documento? O que acontece com um plantão na troca de turno? Como retomar uma partida se alguém perder a conexão?
+Sou **Evandro Andrade**, desenvolvedor full stack da New Wave Sistemas Digitais. Trabalho com infraestrutura de TI na saúde e desenvolvo aplicações para recrutamento, gestão hospitalar e comércio. Também crio jogos de navegador para explorar animação, controles por toque e comunicação em tempo real.
 
-## Sistemas que desenvolvo
+## Projeto em destaque · J&S Empregos
 
-### [J&S Empregos](https://github.com/Evandro-J-O-Andrade/jstercerizados) · Recrutamento e seleção
+**[Visitar a plataforma](https://jsempregos.com.br/)　·　[Explorar o código](https://github.com/Evandro-J-O-Andrade/jstercerizados)　·　[Conhecer o canal no YouTube](https://youtube.com/@jsempregos)**
 
-Uma plataforma para quem procura trabalho e para as equipes que gerenciam vagas e candidaturas. O site público e a área autenticada compartilham o mesmo projeto. Trabalho na separação de acesso entre empresas, nos fluxos de currículo e na geração das páginas que os buscadores encontram.
+Uma vaga começa no painel de uma empresa. Para chegar até o candidato, ela precisa de uma página pública que possa ser encontrada, lida no celular e usada para iniciar uma candidatura. O currículo, por sua vez, precisa ficar restrito a quem tem autorização para acessá-lo.
 
-**Para explorar** — [orquestração do SEO](https://github.com/Evandro-J-O-Andrade/jstercerizados/blob/main/scripts/seo-orchestrator.mjs) · [código da aplicação](https://github.com/Evandro-J-O-Andrade/jstercerizados/tree/main/src)
+Na J&S, trabalho nos dois lados desse fluxo com **React, TypeScript, Supabase e PostgreSQL**.
 
-### [Gestão Médica](https://github.com/Evandro-J-O-Andrade/SistemaCadastroMedicos) · Operação hospitalar
+- **Produto** — jornadas separadas para candidatos e empresas, com gestão de vagas, currículos e processos seletivos.
+- **Arquitetura** — módulos com responsabilidades próprias e controle de acesso por organização e perfil.
+- **SEO técnico** — geração de páginas, metadados e sitemaps a partir do conteúdo disponível.
 
-Sistema em desenvolvimento para cadastro de profissionais, organização de plantões e relatórios. Um dos desafios é representar a continuidade do trabalho quando o plantão atravessa a meia-noite. A aplicação separa a entrada do usuário, a escolha da conta e as áreas administrativas.
+#### Uma falha que mudou o que eu testo
 
-**Para explorar** — [rotas e áreas de acesso](https://github.com/Evandro-J-O-Andrade/SistemaCadastroMedicos/blob/main/src/App.tsx)
+Uma verificação local aprovava 61 URLs, mas a geração produzia 85. Faltavam 6 artigos e 18 páginas regionais na conferência. Corrigi a cobertura do verificador e separei duas perguntas no processo de entrega. O arquivo foi gerado? O endereço publicado responde?
 
-## Jogos de navegador
+[Ver o orquestrador de SEO](https://github.com/Evandro-J-O-Andrade/jstercerizados/blob/main/scripts/seo-orchestrator.mjs) · [Ler a nota técnica](notas/seo.md)
 
-| Projeto | O que vale explorar |
+## Sistemas para saúde
+
+| Projeto | Problema que estou resolvendo |
 | --- | --- |
-| [Charisma — O Lobo da Penumbra](https://github.com/Evandro-J-O-Andrade/charisma-penumbra) | RPG em português com campanha offline e arena cooperativa. O [teste com dois clientes](https://github.com/Evandro-J-O-Andrade/charisma-penumbra/blob/main/server/test.mjs) cobre conexão, pausa e retorno à sala. |
-| [Arcade Lunar](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha) | Cobrinha, Blocos da Lua e Patrulha Estelar. Separei as [regras da Cobrinha](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha/blob/main/assets/js/snake-engine.js) da interface para testar movimentos sem abrir o navegador. |
+| [Gestão Médica Alpha](https://gestaocrm.pages.dev/) | Organizar cadastros, plantões e relatórios, inclusive quando um turno atravessa a meia-noite. [Rotas da aplicação](https://github.com/Evandro-J-O-Andrade/SistemaCadastroMedicos/blob/main/src/App.tsx) |
+| [Remoção Alpha](https://remocaoalpha.pages.dev/) | Acompanhar as etapas de uma remoção de paciente e dar continuidade ao atendimento entre equipes. [Repositório](https://github.com/Evandro-J-O-Andrade/RemocaoAlpha) |
+| [New Wave Enterprise](https://portalsaasentreprise.pages.dev/) | Meu primeiro projeto SaaS voltado a um sistema de informação hospitalar (HIS). |
 
-## Web e comércio
+As áreas operacionais podem exigir autenticação.
 
-- [New Wave Sistemas Digitais](https://github.com/Evandro-J-O-Andrade/SiteNewWaveSistema2) — evolução de um site institucional em HTML, CSS e JavaScript para uma aplicação com Next.js e TypeScript.
-- [Angel Cosméticos](https://github.com/Evandro-J-O-Andrade/LojaVirtualComCarrinhoDeCompras) — loja virtual com carrinho. [Visitar a loja](https://angelcosmeticos.netlify.app/).
-- [Pedacinho de Felicidade](https://github.com/Evandro-J-O-Andrade/pedacinho-de-felicidade) — projeto de comércio para confeitaria e festas, com catálogo e montagem de pedidos.
+## Jogos no navegador
+
+**[Jogar Arcade Lunar](https://snackeplus.netlify.app/)** · [Código dos três jogos](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha)
+
+Cobrinha Lunar, Blocos da Lua e Patrulha Estelar compartilham o mesmo menu. Separei as [regras da Cobrinha](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha/blob/main/assets/js/snake-engine.js) da interface para testar movimentos sem abrir o navegador.
+
+**[Charisma — O Lobo da Penumbra](https://github.com/Evandro-J-O-Andrade/charisma-penumbra)** · [Teste cooperativo](https://github.com/Evandro-J-O-Andrade/charisma-penumbra/blob/main/server/test.mjs)
+
+RPG em português com campanha offline e arena para dois jogadores. O teste abre duas conexões, acompanha os movimentos e verifica se a partida pausa e volta quando um jogador se reconecta.
+
+## Conteúdo e marketing digital
+
+Estou aprendendo marketing digital na prática. Participei da criação do [canal da J&S Empregos](https://youtube.com/@jsempregos), onde trabalhamos orientações para candidatos. Meu próximo passo é acompanhar o caminho entre uma busca, uma leitura e uma candidatura, preservando a privacidade de quem usa a plataforma.
+
+<details>
+<summary><strong>Outros projetos · comércio, serviços e interfaces</strong></summary>
+
+| Projeto | O que explorei |
+| --- | --- |
+| [New Wave Sistemas Digitais](https://github.com/Evandro-J-O-Andrade/SiteNewWaveSistema2) | Refatoração gradual do site institucional em Next.js e TypeScript. |
+| [Pet Rations Express](https://meupet.pages.dev/) | Organização de produtos e ofertas para uma casa de ração. |
+| [SushiMan](https://bushidodelivery.pages.dev/) | Cardápio e experiência de delivery. |
+| [SkyNet](https://skynetstream.pages.dev/) | Página de apresentação de planos de streaming. |
+| [Pedacinhos de Felicidade](https://pedacinhodefelicidade.pages.dev/) | Catálogo de confeitaria e montagem de pedidos. |
+| Angel Cosméticos | Experiência de compra em uma loja virtual. |
+
+Outros projetos da minha trajetória — [Barbearia King Studiun](https://barbeariakingstudiun.pages.dev/) · [Call of Pop](https://callofpop.netlify.app/)
+
+</details>
 
 ## Ferramentas que uso
 
@@ -41,3 +72,4 @@ Sistema em desenvolvimento para cadastro de profissionais, organização de plan
 | Infraestrutura | Linux, Windows, redes, OPNsense e pfSense |
 
 [![Grade de contribuições em forma de cobrinha](https://raw.githubusercontent.com/Evandro-J-O-Andrade/evandro-j-o-andrade/output/github-contribution-grid-snake.svg)](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha)
+
