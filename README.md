@@ -24,12 +24,15 @@ Uma verificação local aprovava 61 URLs, mas a geração produzia 85. Faltavam 
 
 ## Atividade no GitHub
 
-<p align="center">
-  <a href="https://github.com/Evandro-J-O-Andrade?tab=overview"><img width="53%" alt="Commits públicos, pull requests, issues e classificação de Evandro Andrade" src="https://github-readme-stats.vercel.app/api?username=Evandro-J-O-Andrade&amp;include_all_commits=true&amp;show_icons=true&amp;hide_rank=false&amp;rank_icon=default&amp;locale=pt-br&amp;bg_color=0D2030&amp;title_color=6CE8CA&amp;text_color=E5EEF9&amp;icon_color=FFBB79&amp;ring_color=6CE8CA&amp;hide_border=true&amp;border_radius=14" /></a>
-  <a href="https://github.com/Evandro-J-O-Andrade?tab=repositories"><img width="44%" alt="Distribuição das linguagens mais usadas nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Evandro-J-O-Andrade&amp;layout=compact&amp;langs_count=8&amp;locale=pt-br&amp;bg_color=0D2030&amp;title_color=6CE8CA&amp;text_color=E5EEF9&amp;hide_border=true&amp;border_radius=14" /></a>
-</p>
+| Commits públicos | Pull requests | Estrelas | Linguagens | Classificação estimada |
+| :---: | :---: | :---: | :---: | :---: |
+| **2088** | **13** | **15** | **11** | **B-** |
 
-<sub>[Contribuições](https://github.com/Evandro-J-O-Andrade?tab=overview) · [Repositórios por linguagem](https://github.com/Evandro-J-O-Andrade?tab=repositories) · [Como a classificação é calculada](https://github.com/anuraghazra/github-readme-stats#github-stats-card)</sub>
+**Linguagens por volume de código** · Repositórios públicos próprios, sem forks
+
+**HTML** 44.6% · **TypeScript** 37.3% · **JavaScript** 7.0% · **PLpgSQL** 5.8% · **CSS** 4.4% · **Python** 0.4% · **PowerShell** 0.2% · **PHP** 0.2%
+
+<sub>[Atividade pública](https://github.com/Evandro-J-O-Andrade?tab=overview) · [Critério da estimativa](.github/workflows/perfil-publico.yml) inspirado em [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)</sub>
 
 ## Sistemas para saúde
 
