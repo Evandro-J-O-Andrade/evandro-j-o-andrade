@@ -56,7 +56,7 @@ Estou aprendendo marketing digital na prática. Participei da criação do [cana
 | [SushiMan](https://bushidodelivery.pages.dev/) | Cardápio e experiência de delivery. |
 | [SkyNet](https://skynetstream.pages.dev/) | Página de apresentação de planos de streaming. |
 | [Pedacinhos de Felicidade](https://pedacinhodefelicidade.pages.dev/) | Catálogo de confeitaria e montagem de pedidos. |
-| Angel Cosméticos | Experiência de compra em uma loja virtual. |
+| [Angel Cosméticos](https://angelcosmeticos.pages.dev/) | Experiência de compra em uma loja virtual. |
 
 Outros projetos da minha trajetória — [Barbearia King Studiun](https://barbeariakingstudiun.pages.dev/) · [Call of Pop](https://callofpop.netlify.app/)
 
