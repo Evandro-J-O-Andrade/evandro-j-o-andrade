@@ -1,103 +1,43 @@
-# 👨‍💻 Evandro Andrade
+![Evandro Andrade • Desenvolvimento full stack, infraestrutura e jogos](evandro-andrade.svg)
 
-Fullstack Developer | Node.js • React • MySQL
+[LinkedIn](https://www.linkedin.com/in/evandrojoandrade/) · [YouTube](https://www.youtube.com/@Yasnanakase) · [Instagram](https://instagram.com/evandrojoandrade/)
 
-## 🚀 Sobre mim
+Trabalho com desenvolvimento de software e infraestrutura de TI em ambientes de saúde. Essa experiência orienta as perguntas que faço ao projetar um sistema. Quem pode acessar um documento? O que acontece com um plantão na troca de turno? Como retomar uma partida se alguém perder a conexão?
 
-Atuo com desenvolvimento de aplicações utilizando:
+## Sistemas que desenvolvo
 
-- Node.js
-- React
-- MySQL
-- PHP
-- JavaScript
+### [J&S Empregos](https://github.com/Evandro-J-O-Andrade/jstercerizados) · Recrutamento e seleção
 
-Também possuo experiência com infraestrutura de TI:
+Uma plataforma para quem procura trabalho e para as equipes que gerenciam vagas e candidaturas. O site público e a área autenticada compartilham o mesmo projeto. Trabalho na separação de acesso entre empresas, nos fluxos de currículo e na geração das páginas que os buscadores encontram.
 
-- Linux e Windows
-- Redes e firewall (OPNsense / pfSense)
-- Ambientes corporativos (área da saúde)
+**Para explorar** — [orquestração do SEO](https://github.com/Evandro-J-O-Andrade/jstercerizados/blob/main/scripts/seo-orchestrator.mjs) · [código da aplicação](https://github.com/Evandro-J-O-Andrade/jstercerizados/tree/main/src)
 
----
+### [Gestão Médica](https://github.com/Evandro-J-O-Andrade/SistemaCadastroMedicos) · Operação hospitalar
 
-## 🧠 Diferencial
+Sistema em desenvolvimento para cadastro de profissionais, organização de plantões e relatórios. Um dos desafios é representar a continuidade do trabalho quando o plantão atravessa a meia-noite. A aplicação separa a entrada do usuário, a escolha da conta e as áreas administrativas.
 
-Integro desenvolvimento e infraestrutura, criando soluções completas — do backend à aplicação final.
+**Para explorar** — [rotas e áreas de acesso](https://github.com/Evandro-J-O-Andrade/SistemaCadastroMedicos/blob/main/src/App.tsx)
 
----
+## Jogos de navegador
 
-## 💻 Projeto em destaque
+| Projeto | O que vale explorar |
+| --- | --- |
+| [Charisma — O Lobo da Penumbra](https://github.com/Evandro-J-O-Andrade/charisma-penumbra) | RPG em português com campanha offline e arena cooperativa. O [teste com dois clientes](https://github.com/Evandro-J-O-Andrade/charisma-penumbra/blob/main/server/test.mjs) cobre conexão, pausa e retorno à sala. |
+| [Arcade Lunar](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha) | Cobrinha, Blocos da Lua e Patrulha Estelar. Separei as [regras da Cobrinha](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha/blob/main/assets/js/snake-engine.js) da interface para testar movimentos sem abrir o navegador. |
 
-### 🎂 Plataforma de E-commerce
+## Web e comércio
 
-Sistema web para venda de produtos de festas com foco em experiência do usuário.
+- [New Wave Sistemas Digitais](https://github.com/Evandro-J-O-Andrade/SiteNewWaveSistema2) — evolução de um site institucional em HTML, CSS e JavaScript para uma aplicação com Next.js e TypeScript.
+- [Angel Cosméticos](https://github.com/Evandro-J-O-Andrade/LojaVirtualComCarrinhoDeCompras) — loja virtual com carrinho. [Visitar a loja](https://angelcosmeticos.netlify.app/).
+- [Pedacinho de Felicidade](https://github.com/Evandro-J-O-Andrade/pedacinho-de-felicidade) — projeto de comércio para confeitaria e festas, com catálogo e montagem de pedidos.
 
-🔗 https://pedacinhosdefelicidade.netlify.app/
+## Ferramentas que uso
 
-- Interface responsiva  
-- Carrinho de compras  
-- Integração com redes sociais  
+| Área | Tecnologias |
+| --- | --- |
+| Interfaces | React, TypeScript, Next.js, Tailwind CSS, Vite, Canvas |
+| Backend e dados | Node.js, PHP, PostgreSQL, Supabase, MySQL |
+| Qualidade e entrega | Git, GitHub Actions, Vitest, Playwright |
+| Infraestrutura | Linux, Windows, redes, OPNsense e pfSense |
 
----
-
-## 📊 Tecnologias
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
----
-
-## 📫 Contato
-<img width="1983" height="793" alt="ChatGPT Image 26 de abr  de 2026, 03_07_54" src="https://github.com/user-attachments/assets/455bcf8f-a7f6-4d27-8010-8c3676d9aac6" />
-https://www.linkedin.com/in/evandrojoandrade/
-<div> 
-        <br>
-        <a href="https://github.com/evandro-j-o-andrade">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Evandro-J-O-Andrade&show_icons=true&theme=radical&include_all_comits=true&count_private=true"/>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Evandro-J-O-Andrade&layout=compact&langs_count=16&theme=radical"/>
-
- </div>
- 
-##
-
-<div style="display: inline_block"><br>
-    <br>    
-        
-  <img align="center" alt="Evandro-j-o-andrade-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Evandro-j-o-andrade-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Evandro-j-o-andrade-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Evandro-j-o-andrade-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Evandro-j-o-andrade-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Evandro-j-o-andrade-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Evandro-j-o-andrade-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Evandro-j-o-andrade-Mysql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Evandro-j-o-andrade-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/java/java-plain.svg">
-        
-</div>
-  
-  ##
- 
-<div> 
-        <br> 
-  <a href="https://www.youtube.com/@Yasnanakase" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/evandrojoandrade" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.twitch.tv/" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:evandro_j.o.a@hotmail.com"><img src="https://img.shields.io/badge/-Hotmail-%23333?style=for-the-badge&logo=Hotmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/evandrojoandrade/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
-
-##
-<div>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evandro-j-o-andrade/evandro-j-o-andrade/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evandro-j-o-andrade/evandro-j-o-andrade/output/github-contribution-grid-snake.svg">
-  </picture>
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/evandro-j-o-andrade/evandro-j-o-andrade/output/github-contribution-grid-snake.svg"> 
-</div>
-
-
-_generated with [Evandro Andrade](https://github.com/evandro-j-o-andrade)_
-##
+[![Grade de contribuições em forma de cobrinha](https://raw.githubusercontent.com/Evandro-J-O-Andrade/evandro-j-o-andrade/output/github-contribution-grid-snake.svg)](https://github.com/Evandro-J-O-Andrade/Jogos-Cobrinha)
