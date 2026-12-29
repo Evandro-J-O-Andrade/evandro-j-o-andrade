@@ -1,0 +1,72 @@
+name: Atividade pública do perfil
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * 1'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/perfil-publico.yml']
+permissions:
+  contents: write
+concurrency:
+  group: perfil-publico
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Calcular dados públicos e atualizar o README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import urllib.request as u, json, os, base64, collections, re
+          repo=os.environ['GITHUB_REPOSITORY']
+          owner=repo.split('/')[0]
+          def api(path, payload=None):
+              req=u.Request('https://api.github.com/'+path, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'}, data=json.dumps(payload).encode() if payload else None, method='PUT' if payload else 'GET')
+              with u.urlopen(req,timeout=25) as r:
+                  return json.load(r)
+          def total(kind,query):
+              result=api('search/'+kind+'?per_page=1&q='+query+'+is:public')
+              if result.get('incomplete_results'): raise RuntimeError('Consulta incompleta')
+              return result['total_count']
+          commits=total('commits','author:'+owner)
+          prs=total('issues','is:pr+author:'+owner)
+          issues=total('issues','is:issue+author:'+owner)
+          reviews=total('issues','is:pr+reviewed-by:'+owner+'+-author:'+owner)
+          followers=api('users/'+owner)['followers']
+          langs=collections.Counter()
+          stars=0
+          page=1
+          while True:
+              batch=api(f'users/{owner}/repos?type=owner&per_page=100&page={page}')
+              for r in batch:
+                  if r['fork'] or r['private']: continue
+                  stars+=r['stargazers_count']
+                  langs.update(api('repos/'+r['full_name']+'/languages'))
+              if len(batch)<100: break
+              page+=1
+          if not langs or not commits: raise RuntimeError('Sem dados suficientes')
+          # Estimativa inspirada em github-readme-stats, com PRs revisados como indicador de revisões
+          score=100*(2*2**(-commits/1000)+3*2**(-prs/50)+2**(-issues/25)+2**(-reviews/2)+4/(1+stars/50)+1/(1+followers/10))/12
+          grade=next(g for cutoff,g in zip([1,12.5,25,37.5,50,62.5,75,87.5,100],['S','A+','A','A-','B+','B','B-','C+','C']) if score<=cutoff)
+          body=f"""## Atividade no GitHub
+
+          | Commits públicos | Pull requests | Estrelas | Linguagens | Classificação estimada |
+          | :---: | :---: | :---: | :---: | :---: |
+          | **{commits}** | **{prs}** | **{stars}** | **{len(langs)}** | **{grade}** |
+
+          **Linguagens por volume de código** · Repositórios públicos próprios, sem forks
+
+          """
+          body+=' · '.join(f'**{k}** {100*v/sum(langs.values()):.1f}%' for k,v in langs.most_common(8))
+          body+='\n\n<sub>[Atividade pública](https://github.com/'+owner+'?tab=overview) · [Critério da estimativa](.github/workflows/perfil-publico.yml) inspirado em [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)</sub>\n\n'
+          path='repos/'+repo+'/contents/README.md'
+          old=api(path+'?ref=main')
+          src=base64.b64decode(old['content']).decode()
+          new,n=re.subn(r'(?ms)^## Atividade no GitHub\n.*?(?=^## Sistemas para saúde)',lambda _:body,src)
+          if n!=1: raise RuntimeError('Seção ausente ou ambígua')
+          if new!=src:
+              api(path,dict(message='docs: atualizar indicadores públicos do perfil',branch='main',sha=old['sha'],content=base64.b64encode(new.encode()).decode()))
+          PY
